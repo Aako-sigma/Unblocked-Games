@@ -1,0 +1,74 @@
+[
+  {
+    "id": "2048",
+    "title": "2048",
+    "category": "Puzzle",
+    "url": "https://play2048.co/",
+    "thumbnail": "https://picsum.photos/seed/2048/400/300",
+    "description": "Join the numbers to get to the 2048 tile!"
+  },
+  {
+    "id": "hextris",
+    "title": "Hextris",
+    "category": "Arcade",
+    "url": "https://hextris.io/",
+    "thumbnail": "https://picsum.photos/seed/hextris/400/300",
+    "description": "Fast-paced puzzle game inspired by Tetris."
+  },
+  {
+    "id": "dino",
+    "title": "Chrome Dino",
+    "category": "Arcade",
+    "url": "https://offline-dino-game.firebaseapp.com/",
+    "thumbnail": "https://picsum.photos/seed/dino/400/300",
+    "description": "The classic T-Rex runner from Chrome."
+  },
+  {
+    "id": "tetris",
+    "title": "Tetris",
+    "category": "Classic",
+    "url": "https://tetris.com/play-tetris",
+    "thumbnail": "https://picsum.photos/seed/tetris/400/300",
+    "description": "The world-famous puzzle game."
+  },
+  {
+    "id": "pacman",
+    "title": "Google Pacman",
+    "category": "Classic",
+    "url": "https://www.google.com/logos/2010/pacman10-i.html",
+    "thumbnail": "https://picsum.photos/seed/pacman/400/300",
+    "description": "The iconic Google Doodle version of Pacman."
+  },
+  {
+    "id": "flappy",
+    "title": "Flappy Bird",
+    "category": "Arcade",
+    "url": "https://flappybird.io/",
+    "thumbnail": "https://picsum.photos/seed/flappy/400/300",
+    "description": "Tap to fly through the pipes."
+  },
+  {
+    "id": "slope",
+    "title": "Slope",
+    "category": "Action",
+    "url": "https://kbhgames.com/game/slope",
+    "thumbnail": "https://picsum.photos/seed/slope/400/300",
+    "description": "High-speed ball runner game."
+  },
+  {
+    "id": "chess",
+    "title": "Lichess",
+    "category": "Strategy",
+    "url": "https://lichess.org/tv",
+    "thumbnail": "https://picsum.photos/seed/chess/400/300",
+    "description": "Play chess against the world."
+  },
+  {
+    "id": "snake",
+    "title": "Google Snake",
+    "category": "Classic",
+    "url": "https://www.google.com/logos/2010/snake10-i.html",
+    "thumbnail": "https://picsum.photos/seed/snake/400/300",
+    "description": "The classic snake game."
+  }
+]
